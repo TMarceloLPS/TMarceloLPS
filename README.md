@@ -129,12 +129,13 @@ Minha trajetória une a base analítica da computação com a vivência operacio
       <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/receipt.svg?color=%2338bdf8" height="22" align="absmiddle"/> <a href="#">TerreiroOS</a></h3>
-      <sub><b>Operação e vendas</b></sub>
-      <p>Plataforma full-stack desenvolvida para modernizar e centralizar a gestão operacional, litúrgica, financeira, educacional e comunitária de casas religiosas e associações sem fins lucrativos. O sistema substitui controles manuais e fluxos descentralizados em aplicativos de mensagens por um ecossistema único, containerizado e acessível via web.</p>
+      <h3><img src="https://api.iconify.design/lucide/layout-grid.svg?color=%2338bdf8" height="22" align="absmiddle"/> <a href="https://github.com/TMarceloLPS/terreiroos">TerreiroOS</a></h3>
+      <sub><b>Gestão para casas religiosas</b> · Em produção</sub>
+      <p>Plataforma web que une atendimento com painel de chamada em tempo real, PDV, financeiro e portal da comunidade.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
     </td>
   </tr>
 </table>
