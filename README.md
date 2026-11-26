@@ -1,4 +1,4 @@
-# Olá, eu sou o Marcelo 👋
+# Olá, eu sou o Marcelo
 
 Estudante de **Engenharia de Computação** focado em desenvolvimento **Back-end**, **Processamento Digital de Sinais (DSP)** e construção de sistemas práticos que conectam software robusto a hardware embarcado.
 
