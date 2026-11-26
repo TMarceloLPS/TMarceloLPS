@@ -120,7 +120,7 @@ Minha trajetória une a base analítica da computação com a vivência operacio
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%2338bdf8" height="22" align="absmiddle"/> <a href="#">CRM Kanban Multi-usuário</a></h3>
+      <h3><img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%2338bdf8" height="22" align="absmiddle"/> <a href="#">VeloCRM</a></h3>
       <sub><b>Gestão comercial</b> · Em desenvolvimento</sub>
       <p>Aplicação web completa para gestão de clientes com funil personalizável, isolamento de dados por usuário e integração direta com WhatsApp.</p>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
@@ -129,9 +129,9 @@ Minha trajetória une a base analítica da computação com a vivência operacio
       <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/receipt.svg?color=%2338bdf8" height="22" align="absmiddle"/> <a href="#">Sistema de Gestão / PDV Web</a></h3>
+      <h3><img src="https://api.iconify.design/lucide/receipt.svg?color=%2338bdf8" height="22" align="absmiddle"/> <a href="#">TerreiroOS</a></h3>
       <sub><b>Operação e vendas</b></sub>
-      <p>Aplicação back-end e interface web para controle operacional, vendas e persistência em banco de dados relacional.</p>
+      <p>Plataforma full-stack desenvolvida para modernizar e centralizar a gestão operacional, litúrgica, financeira, educacional e comunitária de casas religiosas e associações sem fins lucrativos. O sistema substitui controles manuais e fluxos descentralizados em aplicativos de mensagens por um ecossistema único, containerizado e acessível via web.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
